@@ -41,7 +41,7 @@ def ingest_data(db: Session = Depends(get_db)):
     }
 
 
-# ✅ Get customers API (Pagination)
+#  Get customers API (Pagination)
 @app.get("/api/customers")
 def get_customers(page: int = 1, limit: int = 5, db: Session = Depends(get_db)):
     offset = (page - 1) * limit

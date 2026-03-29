@@ -10,6 +10,9 @@ Docker is used to run all services together.
 
 This project demonstrates how data flows from one service to another and is stored in a database.
 
+## Repository Link
+https://github.com/asawariijadhav/customer-data-pipeline
+
 ## Architecture
 Flask API -> FastAPI (Ingestion Service) -> PostgreSQL
 
@@ -31,7 +34,7 @@ README.md
 ## How to Run
 
 Clone repository  
-git clone <your-repo-link>  
+git clone https://github.com/asawariijadhav/customer-data-pipeline  
 cd backend-assignment  
 
 Start services  
